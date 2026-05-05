@@ -1,0 +1,13 @@
+:root {
+     /* ФОНЫ */
+    --color-bg-light: #EEEFF1;
+    --color-bg-dark: #34537A;
+    --color-bg-white: #ffffff;
+    /* ШРИФТЫ */
+    --font-family-heading: 'Revalia', sans-serif;
+    --font-family-base: 'Roboto', sans-serif;
+     /* ТЕКСТ */
+    --color-text-light_grey: #727272;
+    --color-text-white: #ffffff;
+    --color-text-dark: #000000;
+}

@@ -1,0 +1,341 @@
+@media screen and (max-width: 1600px) {
+    .part_right_h2 {
+        white-space: nowrap;
+    }
+    .header_part {
+        padding-left: 300px;
+        padding-right: 300px;
+        justify-content: space-around;
+    }
+    .about_me {
+        padding: 40px 20px;
+    }
+    .group_section_2 {
+        gap: 16px;
+        max-width: 130px;
+        height: 45px;
+    }
+    .group_img {
+        max-height: 45px;
+    }
+    .group_p_1 {
+        font-size: 19px;
+        margin-bottom: 8px;
+    }
+    .group_p_2 {
+        font-size: 14px;
+    }
+    .groups_container {
+        padding: 50px 200px;
+        justify-content: space-between;
+    }
+    .all_section_3 {
+        padding: 80px 200px;
+        justify-content: space-between;
+    }
+    .footer {
+        justify-content: space-between;
+        padding: 50px 150px;
+    }
+}
+@media screen and (max-width: 1440px) {
+    .menu {
+    justify-content: space-around;
+   }
+    .logo_p {
+        margin-right: clamp(50px, 10.42vw, 200px);
+    }
+    .header_part {
+        padding-left: 250px;
+        padding-right: 250px;
+    }
+    .part_right_h2 {
+        margin-bottom: 30px;
+    }
+    .part_right_p {
+        margin-bottom: 30px;
+    }
+    .groups_container {
+        padding: 50px 150px;
+        gap: 30px;
+    }
+    .all_section_3 {
+        padding: 70px 100px;
+    }
+    .section_3_img {
+        max-width: 480px;
+    }
+    .section_7_p {
+        padding: 0 20px;
+    }
+    .all_section_7 {
+        padding: clamp(20px, 5vw, 80px) clamp(40px, 8vw, 120px);
+    }
+}
+@media screen and (max-width: 1200px) {
+   .menu {
+        padding: 40px 40px 80px 40px;
+    }
+    .logo_p {
+        margin-right: 0;
+    }
+    .header_part {
+        padding: 0 100px 80px 100px;
+    }
+    .about_me_h4 {
+        margin-bottom: 30px;
+    }
+    .groups_container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-items: center;
+        gap: 40px 30px;
+    }
+    .section_3_h3 {
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+    .line {
+        max-width: 350px;
+    }
+    .line::before {
+        width: calc(100% * 0.78);
+    }
+    .section_3_img {
+        max-width: 400px;
+    }
+    .section_5_1, .section_5_2_2, .section_5_2 {
+        min-width: 220px;
+        max-width: 100%;
+    }
+    .footer {
+        padding: 40px 100px;
+        gap: 20px;
+    }
+}
+@media screen and (max-width: 992px) {
+    .header_part {
+        padding: 0 80px 80px 80px;
+    }
+    .img_laptop_2 {
+        zoom: 0.7;
+    }
+    .all_section_3 {
+        padding: 50px 60px;
+    }
+     .section_3_h3 {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+    .group_text_and_line {
+        gap: 20px;
+    }
+    .line {
+        max-width: 300px;
+    }
+    .line::before {
+        width: calc(100% * 0.78);
+    }
+    .section_3_img {
+        max-width: 350px;
+    }
+    .all_section_5 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .section_5_1, .section_5_2_2, .section_5_2 {
+        min-width: 250px;
+    }
+    .all_section_6 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .section_7_h2 {
+        font-size: 28px;
+        margin-bottom: 35px;
+    }
+    .section_7_p {
+        font-size: 15px;
+        margin-bottom: 45px;
+        padding: 0 20px;
+    }
+    .form_inner {
+        justify-content: space-between;
+    }
+    form input {
+        width: 220px;
+        padding: 14px 18px;
+    }
+    .section_7_textarea {
+        width: 470px;
+        height: 160px;
+        margin-bottom: 40px;
+    }
+    .footer {
+        /* padding: 40px 50px; */
+        gap: 15px;
+    }
+}
+@media screen and (max-width: 800px) {
+    .all_section_3 {
+        flex-direction: column;
+    }
+    .section_3_img {
+    max-width: 555px;
+    width: 100%;
+    }
+    .line {
+        max-width: 445px;
+    }
+    .line::before {
+        width: calc(100% * 0.78);
+    }
+}
+@media screen and (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        padding: 30px 20px 60px 20px;
+        gap: 30px;
+    }
+    .logo_p {
+        margin-right: 0;
+    }
+    .part_right_h2 {
+        font-size: 30px;
+    }
+    .img_laptop_2 {
+        zoom: 0.5;
+    }
+    .part_right_h2 {
+        font-size: 28px;
+    }
+    .about_me_h4 {
+        font-size: 28px;
+    }
+    .groups_container {
+        padding: 50px 80px;
+    }
+    .section_4_h4 {
+        font-size: 28px;
+    }
+    .section_4_h4 {
+        margin-bottom: 25px;
+    }
+    .section_4_p {
+        margin-bottom: 30px;
+    }
+    .all_section_6 {
+        grid-template-columns: repeat(1, 1fr);
+        justify-items: center;
+    }
+    .footer {
+        padding: 40px 50px;
+    }
+    .footer_h4 {
+        font-size: 18px;
+    }
+    .footer_img {
+        zoom: 0.7;
+    }
+}
+@media screen and (max-width: 576px) {
+    .menu_ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    .menu_a {
+        font-size: 18px;
+    }
+    .header_part {
+        flex-direction: column;
+       text-align: center;
+    }
+    .img_laptop_2 {
+        zoom: 0.8;
+    }
+    .part_right_p {
+        text-align: left;
+    }
+    .groups_container {
+     grid-template-columns: repeat(2, 1fr);
+     padding: 50px;
+     gap: 30px 10px;
+    }
+    .line {
+        max-width: 350px;
+    }
+    .line::before {
+        width: calc(100% * 0.78);
+    }
+    .section_5_1, .section_5_2_2, .section_5_2 {
+        min-width: 150px;
+    }
+}
+@media screen and (max-width: 480px) {
+    .all_section_7 {
+        padding: 40px 20px;
+    }
+    .section_7_p {
+        max-width: 350px;
+    }
+    .section_7_p {
+        padding: 0;
+    }
+    .form_inner {
+        flex-direction: column;
+        gap: 10px;
+    }
+    form input {
+        width: 350px;
+    }
+    .section_7_textarea {
+        width: 350px;
+        height: 150px;
+    }
+    .footer {
+        padding: 40px 50px;
+    }
+    .footer_img {
+        zoom: 0.5;
+    }
+    .footer_vk {
+        gap: 6px;
+    }
+    .footer_h4 {
+        font-size: 16px;
+    }
+    .footer_p {
+        font-size: 11px;
+    }
+    }
+@media screen and (max-width: 375px) {
+     .groups_container {
+     grid-template-columns: repeat(1, 1fr);
+     gap: 60px;
+     }
+     .group_section_2 {
+        gap: 30px;
+     }
+     .line {
+        max-width: 200px;
+    }
+     .line::before {
+        width: calc(100% * 0.78);
+    }
+    .section_3_h3 {
+        text-align: center;
+    }
+    .all_section_4 {
+        padding: 40px 20px;
+    }
+    .section_5_1, .section_5_2_2, .section_5_2 {
+        min-width: 80px;
+    }
+    form input {
+        width: 275px;
+    }
+    .section_7_textarea {
+        width: 275px;
+    }
+    .footer {
+        padding: 40px 15px;
+    }
+}
